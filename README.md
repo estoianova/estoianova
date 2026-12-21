@@ -1,6 +1,6 @@
-🍄 Hi, I’m Eleonora Stoianova
+Hi, I’m Eleonora Stoianova
 
-🍂 I am interested in expanding my programming skills by creating new projects and learning new languages.
+I am currently a Junior at Iowa State University studying Mathematics and I have a minor in Computer Science. I am interested in working in IT and Cybersecurity fields, and currently am working on learning how to use Linux.
 
 <!---
 estoianova/estoianova is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
